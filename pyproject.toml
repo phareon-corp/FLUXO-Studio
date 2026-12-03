@@ -1,0 +1,12 @@
+[project]
+name = "fluxo-studio"
+version = "0.1.0"
+description = "Simulador de microfluídica Phareon: montagem, fabricação, simulação com incerteza e memorial de cálculo"
+requires-python = ">=3.11"
+dependencies = ["PySide6>=6.6", "numpy", "scipy", "matplotlib", "shapely>=2.0"]
+
+[project.scripts]
+fluxo-studio = "fluxo_studio.app:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
