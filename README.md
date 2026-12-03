@@ -77,8 +77,8 @@ tests/                 pytest: validação, exemplos, exportação, persistênci
 
 ## Princípios
 
-1. **Toda fórmula tem referência.** As chaves estão em `dados/referencias.py`; `acervo=True` significa conferida no texto
-   completo baixado.
+1. **Toda fórmula tem referência.** As chaves estão em `dados/referencias.py`; `acervo=True` significa que o valor ou a equação foi
+   conferido no texto completo da referência; as demais são citadas de literatura consolidada.
 2. **Todo modelo declara suas hipóteses** e o programa confere cada uma no chip atual (Re, L/w, entrada, newtoniano,
    teto, gotas). Hipótese que cai → atenção, com recomendação de nível.
 3. **O desenho é a simulação.** O comprimento que entra na rede é o comprimento desenhado, e a seção pode ser a que o
@@ -88,11 +88,18 @@ tests/                 pytest: validação, exemplos, exportação, persistênci
 
 ## Limites atuais
 
-- N0 (rede 1-D) e N1 (escoamento 2-D promediado) prontos; o N2 (OpenFOAM em Podman, interface de gotas por VOF) é a próxima fase
-  (`~/Documentos/Phareon/Pesquisa-Microfluidica/documentos/PLANO-SIMULADOR.md`).
+- Prontos: N0 (rede 1-D) e N1 (escoamento 2-D promediado). O N2 (CFD com OpenFOAM) é a próxima fase; veja o roteiro abaixo.
 - A resistência das gotas no canal não entra (Fuerstman 2007); o memorial avisa.
 - Tamanho de gota fora do espremimento e na focalização de fluxo exige N2 ou um substituto treinado.
 - A resistência da DLD e do SHM é aproximada na rede.
+
+## Roteiro
+
+| Fase | O que entra | Pronta quando |
+|---|---|---|
+| **N2 — CFD com OpenFOAM** (próxima) | ponte com o OpenFOAM em contêiner Podman: escoamento monofásico, transporte de escalar e interface de gotas por VOF; malha gerada pelo gmsh a partir da mesma geometria; erro de discretização por GCI em três malhas | a gota estática e a junção T ficam dentro da tolerância |
+| Física acoplada | deformação estrutural (FSI), térmico conjugado, gás rarefeito com deslizamento e DSMC, eletrocinética | os casos de Shidhore, de Arkilic e de eletro-osmose passam |
+| Projeto inverso | substitutos com incerteza para gotas e misturadores, otimização inversa ("quero gotas de 50 µm"), exportação para fabricação | o projeto inverso acerta dentro de ±10 % |
 
 ## Validação do N1
 

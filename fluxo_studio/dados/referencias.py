@@ -1,8 +1,7 @@
 """Banco bibliográfico: toda fórmula e todo valor do programa aponta para cá.
 
-``acervo=True`` significa que o texto completo está em
-``~/Documentos/Phareon/Pesquisa-Microfluidica/artigos`` e que o valor ou a
-equação foi conferido nele. ``acervo=False`` marca referências clássicas
+``acervo=True`` significa que o valor ou a equação foi conferido no texto
+completo da referência. ``acervo=False`` marca referências clássicas
 citadas de conhecimento consolidado, ainda não conferidas no original —
 o memorial de cálculo mostra essa distinção.
 """

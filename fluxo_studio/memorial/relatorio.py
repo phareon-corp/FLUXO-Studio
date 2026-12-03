@@ -246,8 +246,8 @@ def gerar_html(R) -> str:
         H.append("<p>Nenhuma violação.</p>")
 
     # 10 referências
-    H.append("<h2>10 · Referências</h2><p>Em cobalto, as conferidas no texto completo do acervo "
-             "(~/Documentos/Phareon/Pesquisa-Microfluidica); as demais são citadas de literatura consolidada.</p><ol>")
+    H.append("<h2>10 · Referências</h2><p>Em cobalto, as conferidas no texto completo "
+             "da referência; as demais são citadas de literatura consolidada.</p><ol>")
     for k in citadas:
         r = REF[k]
         cls = " class='acervo'" if r["acervo"] else ""

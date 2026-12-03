@@ -2,7 +2,7 @@
 
 Este documento analisa os dispositivos e as estruturas usados em microfluídica e em microrreatores: o que fazem, como
 são fabricados, quais cotas os definem e qual física os governa. Para cada um, diz como o FLUXO-Studio o implementa (ou
-vai implementar). Base: o acervo em `~/Documentos/Phareon/Pesquisa-Microfluidica` (93 textos) e as referências de
+vai implementar). Base: uma revisão de 93 textos da literatura (artigos, livros e fichas técnicas) e as referências de
 `fluxo_studio/dados/referencias.py`.
 
 Convenção das cotas: **w** largura, **h** profundidade (altura do canal), **L** comprimento, **t** espessura do material
@@ -50,7 +50,7 @@ abertura morfológica do polígono com o raio da fresa, e mostra onde ela fica.
   diâmetro e < 20 Hz na frequência (Lashkaripour et al. 2021). Harispe et al. (2026) usam um conjunto de redes neurais
   com incerteza.
 - **No programa:** `flow_focusing`. Calcula Ca no orifício e Q_d/Q_c e acusa assimetria entre as laterais, que gera gotas
-  descentradas. O tamanho fica para o N2 ou para um substituto (fase 6 do plano).
+  descentradas. O tamanho fica para o N2 ou para um substituto (fase de projeto inverso do roteiro, no README).
 
 ---
 
@@ -167,5 +167,5 @@ O que já é simulado, etapa por etapa (tela **Fabricação**):
 3. Estruturas novas: válvula capilar, bomba peristáltica, cruz de eletroforese, zonas térmicas de PCR, filtro de pilares,
    split-and-recombine 3D.
 4. Substitutos com incerteza para gotas (flow-focusing) e projeto inverso ("quero gotas de 50 µm a 100 Hz").
-5. Conferir no original os valores marcados como fora do acervo: solventes de Lee 2003, permeação de Merkel 2000,
+5. Conferir no texto original os valores ainda não conferidos (`acervo=False`): solventes de Lee 2003, permeação de Merkel 2000,
    colagem de Eddings 2008.
